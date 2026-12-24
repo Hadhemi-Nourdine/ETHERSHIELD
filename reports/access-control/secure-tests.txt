@@ -1,0 +1,10 @@
+Compiler run successful!
+
+Ran 4 tests for test/SecureAccessControl.t.sol:SecureAccessControlTest
+[PASS] testAdminCanChangeAdmin() (gas: 45104)
+[PASS] testAdminCanChangeCriticalValue() (gas: 59716)
+[PASS] testUnauthorizedAdminChangeBlocked() (gas: 40640)
+[PASS] testUnauthorizedCriticalChangeBlocked() (gas: 38205)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.21ms (206.72µs CPU time)
+
+Ran 1 test suite in 4.59ms (1.21ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)
