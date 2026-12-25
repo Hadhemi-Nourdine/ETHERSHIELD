@@ -1,7 +1,7 @@
 Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
-'forge clean' running (wd: /home/eya/ETHERSHIELD)
+'forge clean' running (wd: /home/eya/final/ETHERSHIELD)
 'forge config --json' running
-'forge build --build-info --deny never src/secure/SecureDoS.sol' running (wd: /home/eya/ETHERSHIELD)
+'forge build --build-info --deny never src/secure/SecureDoS.sol' running (wd: /home/eya/final/ETHERSHIELD)
 INFO:Detectors:
 Detector: solc-version
 Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
@@ -13,7 +13,7 @@ It is used by:
 Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
 INFO:Detectors:
 Detector: low-level-calls
-Low level call in SecureDoS.withdraw() (src/secure/SecureDoS.sol#22-30):
-	- (success,None) = msg.sender.call{value: amount}() (src/secure/SecureDoS.sol#28)
+Low level call in SecureDoS.withdraw() (src/secure/SecureDoS.sol#21-29):
+	- (success,None) = msg.sender.call{value: amount}() (src/secure/SecureDoS.sol#27)
 Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
 INFO:Slither:src/secure/SecureDoS.sol analyzed (1 contracts with 102 detectors), 2 result(s) found

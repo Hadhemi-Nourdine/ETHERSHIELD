@@ -1,7 +1,7 @@
 Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
-'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
+'forge clean' running (wd: /home/eya/final/ETHERSHIELD)
 'forge config --json' running
-'forge build --build-info --deny never src/vulnerable/VulnerableAccessControl.sol' running (wd: /home/claude/final/ETHERSHIELD)
+'forge build --build-info --deny never src/vulnerable/VulnerableAccessControl.sol' running (wd: /home/eya/final/ETHERSHIELD)
 INFO:Detectors:
 Detector: missing-zero-check
 VulnerableAccessControl.changeAdmin(address).newAdmin (src/vulnerable/VulnerableAccessControl.sol#13) lacks a zero-check on :

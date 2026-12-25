@@ -1,3 +1,5 @@
+Compiling 1 files with Solc 0.8.39
+Solc 0.8.39 finished in 763.59ms
 Compiler run successful with warnings:
 Warning (2018): Function state mutability can be restricted to view
   --> test/AccessControl.t.sol:18:5:
@@ -10,6 +12,6 @@ Ran 3 tests for test/AccessControl.t.sol:AccessControlTest
 [PASS] testAliceIsInitialAdmin() (gas: 10169)
 [PASS] testUnauthorizedAdminChange() (gas: 42880)
 [PASS] testUnauthorizedCriticalValueChange() (gas: 57582)
-Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 1.87ms (129.11µs CPU time)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 1.58ms (229.48µs CPU time)
 
-Ran 1 test suite in 23.53ms (1.87ms CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
+Ran 1 test suite in 10.23ms (1.58ms CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)

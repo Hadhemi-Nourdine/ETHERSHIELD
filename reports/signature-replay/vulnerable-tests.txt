@@ -1,8 +1,10 @@
+Compiling 1 files with Solc 0.8.39
+Solc 0.8.39 finished in 646.96ms
 Compiler run successful with warnings:
 Warning (2018): Function state mutability can be restricted to view
   --> test/SignatureReplay.t.sol:21:5:
    |
-21 |     function signClaim(
+21 |     function signClaim(uint256 amount, uint256 deadline) internal returns (uint8 v, bytes32 r, bytes32 s) {
    |     ^ (Relevant source part starts here and spans across multiple lines).
 
 
@@ -10,6 +12,6 @@ Ran 3 tests for test/SignatureReplay.t.sol:SignatureReplayTest
 [PASS] testExpiredSignatureBlocked() (gas: 41566)
 [PASS] testFirstSignatureUseSucceeds() (gas: 50974)
 [PASS] testSameSignatureCanBeReplayed() (gas: 87979)
-Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 3.03ms (1.61ms CPU time)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 3.87ms (1.03ms CPU time)
 
-Ran 1 test suite in 6.30ms (3.03ms CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
+Ran 1 test suite in 10.73ms (3.87ms CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)

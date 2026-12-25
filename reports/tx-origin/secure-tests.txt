@@ -1,3 +1,5 @@
+Compiling 1 files with Solc 0.8.39
+Solc 0.8.39 finished in 651.33ms
 Compiler run successful with warnings:
 Warning (2018): Function state mutability can be restricted to view
   --> test/SecureTxOrigin.t.sol:23:5:
@@ -11,6 +13,6 @@ Ran 4 tests for test/SecureTxOrigin.t.sol:SecureTxOriginTest
 [PASS] testIntermediaryAttackBlocked() (gas: 48450)
 [PASS] testOwnerCanChangeSecret() (gas: 59695)
 [PASS] testUnauthorizedDirectCallBlocked() (gas: 35327)
-Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.62ms (264.69µs CPU time)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 2.93ms (432.82µs CPU time)
 
-Ran 1 test suite in 5.44ms (1.62ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)
+Ran 1 test suite in 12.26ms (2.93ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)

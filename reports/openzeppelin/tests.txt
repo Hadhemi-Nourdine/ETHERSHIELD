@@ -1,11 +1,11 @@
-Compiling 1 files with Solc 0.8.20
-Solc 0.8.20 finished in 448.09ms
+Compiling 1 files with Solc 0.8.39
+Solc 0.8.39 finished in 566.34ms
 Compiler run successful!
 
 Ran 3 tests for test/OpenZeppelin.t.sol:OpenZeppelinTest
-[PASS] testGuardedVaultBlocksReentrancy() (gas: 690232)
-[PASS] testOnlyOperatorCanChangeValue() (gas: 610078)
-[PASS] testStrangerCannotGrantRole() (gas: 558461)
-Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 836.33µs (619.02µs CPU time)
+[PASS] testGuardedVaultBlocksReentrancy() (gas: 891181)
+[PASS] testOnlyOperatorCanChangeValue() (gas: 783952)
+[PASS] testStrangerCannotGrantRole() (gas: 681931)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 4.92ms (617.04µs CPU time)
 
-Ran 1 test suite in 3.18ms (836.33µs CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
+Ran 1 test suite in 7.36ms (4.92ms CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)

@@ -1,3 +1,5 @@
+Compiling 1 files with Solc 0.8.39
+Solc 0.8.39 finished in 671.81ms
 Compiler run successful!
 
 Ran 4 tests for test/CommitRevealAuction.t.sol:CommitRevealAuctionTest
@@ -5,6 +7,6 @@ Ran 4 tests for test/CommitRevealAuction.t.sol:CommitRevealAuctionTest
 [PASS] testCannotRevealTwice() (gas: 190745)
 [PASS] testHigherRevealedBidWins() (gas: 285862)
 [PASS] testWrongSecretIsRejected() (gas: 97603)
-Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 3.15ms (310.82µs CPU time)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.39ms (405.67µs CPU time)
 
-Ran 1 test suite in 9.61ms (3.15ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)
+Ran 1 test suite in 8.53ms (1.39ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)

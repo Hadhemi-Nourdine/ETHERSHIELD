@@ -1,13 +1,13 @@
-Compiling 2 files with Solc 0.8.20
-Solc 0.8.20 finished in 452.34ms
+Compiling 2 files with Solc 0.8.39
+Solc 0.8.39 finished in 858.83ms
 Compiler run successful!
 
 Ran 1 test for test/SecureVault.t.sol:SecureVaultTest
-[PASS] testNormalWithdrawalWorks() (gas: 25004)
-Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 274.45µs (40.16µs CPU time)
+[PASS] testNormalWithdrawalWorks() (gas: 58566)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 452.84µs (76.19µs CPU time)
 
 Ran 1 test for test/SecureVaultExploit.t.sol:SecureVaultExploitTest
-[PASS] testReentrancyIsBlocked() (gas: 81399)
-Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 528.68µs (418.23µs CPU time)
+[PASS] testReentrancyIsBlocked() (gas: 102465)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 288.82µs (67.14µs CPU time)
 
-Ran 2 test suites in 3.05ms (803.13µs CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
+Ran 2 test suites in 12.83ms (741.66µs CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)

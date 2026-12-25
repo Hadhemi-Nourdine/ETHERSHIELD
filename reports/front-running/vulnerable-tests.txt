@@ -1,13 +1,13 @@
-Compiling 2 files with Solc 0.8.20
-Solc 0.8.20 finished in 454.00ms
+Compiling 2 files with Solc 0.8.39
+Solc 0.8.39 finished in 646.89ms
 Compiler run successful!
 
-Ran 1 test for test/FrontRunning.t.sol:FrontRunningTest
-[PASS] testBobOutbidsAlice() (gas: 77161)
-Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 315.09µs (52.70µs CPU time)
-
 Ran 1 test for test/FrontRunningAttack.t.sol:FrontRunningAttackTest
-[PASS] testMalloryFrontRunsAlice() (gas: 226564)
-Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 523.39µs (453.80µs CPU time)
+[PASS] testMalloryFrontRunsAlice() (gas: 336408)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 614.84µs (400.92µs CPU time)
 
-Ran 2 test suites in 3.23ms (838.47µs CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
+Ran 1 test for test/FrontRunning.t.sol:FrontRunningTest
+[PASS] testBobOutbidsAlice() (gas: 156891)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 2.12ms (115.29µs CPU time)
+
+Ran 2 test suites in 14.34ms (2.73ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
