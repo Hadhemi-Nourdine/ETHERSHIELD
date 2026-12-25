@@ -1,0 +1,15 @@
+Compiler run successful with warnings:
+Warning (2018): Function state mutability can be restricted to view
+  --> test/TxOrigin.t.sol:23:5:
+   |
+23 |     function testAliceIsOwner() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+
+Ran 3 tests for test/TxOrigin.t.sol:TxOriginTest
+[PASS] testAliceIsOwner() (gas: 10148)
+[PASS] testIntermediaryCanExploitTxOrigin() (gas: 67441)
+[PASS] testUnauthorizedDirectCallBlocked() (gas: 35305)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 456.86µs (110.11µs CPU time)
+
+Ran 1 test suite in 4.28ms (456.86µs CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
