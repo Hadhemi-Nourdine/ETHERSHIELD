@@ -1,4 +1,22 @@
 Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
-'forge clean' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
 'forge config --json' running
-'forge build --build-info --deny never src/vulnerable/TxOriginVulnerable.sol' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge build --build-info --deny never src/vulnerable/TxOriginVulnerable.sol' running (wd: /home/claude/final/ETHERSHIELD)
+INFO:Detectors:
+Detector: tx-origin
+TxOriginVulnerable.changeSecret(uint256) (src/vulnerable/TxOriginVulnerable.sol#13-16) uses tx.origin for authorization: require(bool,string)(tx.origin == owner,Not owner) (src/vulnerable/TxOriginVulnerable.sol#14)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-usage-of-txorigin
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (src/vulnerable/TxOriginVulnerable.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Detectors:
+Detector: immutable-states
+TxOriginVulnerable.owner (src/vulnerable/TxOriginVulnerable.sol#5) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+INFO:Slither:src/vulnerable/TxOriginVulnerable.sol analyzed (1 contracts with 102 detectors), 3 result(s) found

@@ -1,4 +1,18 @@
 Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
-'forge clean' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
 'forge config --json' running
-'forge build --build-info --deny never src/secure/SecureTxOrigin.sol' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge build --build-info --deny never src/secure/SecureTxOrigin.sol' running (wd: /home/claude/final/ETHERSHIELD)
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (src/secure/SecureTxOrigin.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Detectors:
+Detector: immutable-states
+SecureTxOrigin.owner (src/secure/SecureTxOrigin.sol#5) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+INFO:Slither:src/secure/SecureTxOrigin.sol analyzed (1 contracts with 102 detectors), 2 result(s) found

@@ -1,4 +1,19 @@
 Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
-'forge clean' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
 'forge config --json' running
-'forge build --build-info --deny never src/secure/SecureAccessControl.sol' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge build --build-info --deny never src/secure/SecureAccessControl.sol' running (wd: /home/claude/final/ETHERSHIELD)
+INFO:Detectors:
+Detector: events-access
+SecureAccessControl.changeAdmin(address) (src/secure/SecureAccessControl.sol#17-20) should emit an event for: 
+	- admin = newAdmin (src/secure/SecureAccessControl.sol#19) 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-events-access-control
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (src/secure/SecureAccessControl.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Slither:src/secure/SecureAccessControl.sol analyzed (1 contracts with 102 detectors), 2 result(s) found

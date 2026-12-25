@@ -1,0 +1,10 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
+'forge config --json' running
+'forge build --build-info --deny never src/secure/SecureVaultOZ.sol' running (wd: /home/claude/final/ETHERSHIELD)
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in SecureVaultOZ.withdraw() (src/secure/SecureVaultOZ.sol#14-22):
+	- (success,None) = msg.sender.call{value: amount}() (src/secure/SecureVaultOZ.sol#20)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:src/secure/SecureVaultOZ.sol analyzed (2 contracts with 102 detectors), 1 result(s) found

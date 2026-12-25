@@ -1,0 +1,21 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
+'forge config --json' running
+'forge build --build-info --deny never src/vulnerable/FrontRunningVulnerable.sol' running (wd: /home/claude/final/ETHERSHIELD)
+INFO:Detectors:
+Detector: locked-ether
+Contract locking ether found:
+	Contract FrontRunningVulnerable (src/vulnerable/FrontRunningVulnerable.sol#4-14) has payable functions:
+	 - FrontRunningVulnerable.bid() (src/vulnerable/FrontRunningVulnerable.sol#8-13)
+	But does not have a function to withdraw the ether
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#contracts-that-lock-ether
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (src/vulnerable/FrontRunningVulnerable.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Slither:src/vulnerable/FrontRunningVulnerable.sol analyzed (1 contracts with 102 detectors), 2 result(s) found

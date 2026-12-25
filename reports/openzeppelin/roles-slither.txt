@@ -1,0 +1,5 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
+'forge config --json' running
+'forge build --build-info --deny never src/secure/SecureRoles.sol' running (wd: /home/claude/final/ETHERSHIELD)
+INFO:Slither:src/secure/SecureRoles.sol analyzed (6 contracts with 102 detectors), 0 result(s) found

@@ -1,4 +1,30 @@
 Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
-'forge clean' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge clean' running (wd: /home/claude/final/ETHERSHIELD)
 'forge config --json' running
-'forge build --build-info --deny never src/vulnerable/SignatureReplayVulnerable.sol' running (wd: /home/hadheminourdine/ETHERSHIELD)
+'forge build --build-info --deny never src/vulnerable/SignatureReplayVulnerable.sol' running (wd: /home/claude/final/ETHERSHIELD)
+INFO:Detectors:
+Detector: missing-zero-check
+SignatureReplayVulnerable.constructor(address).signerAddress (src/vulnerable/SignatureReplayVulnerable.sol#7) lacks a zero-check on :
+		- signer = signerAddress (src/vulnerable/SignatureReplayVulnerable.sol#8)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+INFO:Detectors:
+Detector: timestamp
+SignatureReplayVulnerable.claim(uint256,uint256,uint8,bytes32,bytes32) (src/vulnerable/SignatureReplayVulnerable.sol#11-22) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp <= deadline,Expired) (src/vulnerable/SignatureReplayVulnerable.sol#12)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (src/vulnerable/SignatureReplayVulnerable.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in SignatureReplayVulnerable.claim(uint256,uint256,uint8,bytes32,bytes32) (src/vulnerable/SignatureReplayVulnerable.sol#11-22):
+	- (success,None) = address(msg.sender).call{value: amount}() (src/vulnerable/SignatureReplayVulnerable.sol#20)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:src/vulnerable/SignatureReplayVulnerable.sol analyzed (1 contracts with 102 detectors), 4 result(s) found

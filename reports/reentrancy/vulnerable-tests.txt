@@ -1,0 +1,13 @@
+Compiling 41 files with Solc 0.8.20
+Solc 0.8.20 finished in 592.31ms
+Compiler run successful!
+
+Ran 1 test for test/Reentrancy.t.sol:ReentrancyTest
+[PASS] testNormalDepositAndWithdraw() (gas: 24750)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 4.48ms (382.47µs CPU time)
+
+Ran 1 test for test/ReentrancyExploit.t.sol:ReentrancyExploitTest
+[PASS] testReentrancyDrainsMoreThanDeposit() (gas: 77083)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 147.22µs (30.50µs CPU time)
+
+Ran 2 test suites in 10.76ms (4.62ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
