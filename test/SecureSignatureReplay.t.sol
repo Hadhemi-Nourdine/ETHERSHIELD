@@ -12,9 +12,7 @@ contract SecureSignatureReplayTest is Test {
     SecureSignatureReplay target;
 
     bytes32 constant CLAIM_TYPEHASH =
-        keccak256(
-            "Claim(address recipient,uint256 amount,uint256 nonce,uint256 deadline)"
-        );
+        keccak256("Claim(address recipient,uint256 amount,uint256 nonce,uint256 deadline)");
 
     function setUp() public {
         signer = vm.addr(signerPrivateKey);
@@ -23,28 +21,13 @@ contract SecureSignatureReplayTest is Test {
         vm.deal(address(target), 2 ether);
     }
 
-    function signClaim(
-        uint256 amount,
-        uint256 nonce,
-        uint256 deadline
-    ) internal returns (uint8 v, bytes32 r, bytes32 s) {
-        bytes32 structHash = keccak256(
-            abi.encode(
-                CLAIM_TYPEHASH,
-                bob,
-                amount,
-                nonce,
-                deadline
-            )
-        );
+    function signClaim(uint256 amount, uint256 nonce, uint256 deadline)
+        internal
+        returns (uint8 v, bytes32 r, bytes32 s)
+    {
+        bytes32 structHash = keccak256(abi.encode(CLAIM_TYPEHASH, bob, amount, nonce, deadline));
 
-        bytes32 digest = keccak256(
-            abi.encodePacked(
-                "\x19\x01",
-                target.DOMAIN_SEPARATOR(),
-                structHash
-            )
-        );
+        bytes32 digest = keccak256(abi.encodePacked("\x19\x01", target.DOMAIN_SEPARATOR(), structHash));
 
         return vm.sign(signerPrivateKey, digest);
     }
@@ -53,8 +36,7 @@ contract SecureSignatureReplayTest is Test {
         uint256 amount = 1 ether;
         uint256 deadline = block.timestamp + 1 days;
 
-        (uint8 v, bytes32 r, bytes32 s) =
-            signClaim(amount, 0, deadline);
+        (uint8 v, bytes32 r, bytes32 s) = signClaim(amount, 0, deadline);
 
         vm.prank(bob);
         target.claim(amount, deadline, v, r, s);
@@ -67,8 +49,7 @@ contract SecureSignatureReplayTest is Test {
         uint256 amount = 1 ether;
         uint256 deadline = block.timestamp + 1 days;
 
-        (uint8 v, bytes32 r, bytes32 s) =
-            signClaim(amount, 0, deadline);
+        (uint8 v, bytes32 r, bytes32 s) = signClaim(amount, 0, deadline);
 
         vm.prank(bob);
         target.claim(amount, deadline, v, r, s);
@@ -84,8 +65,7 @@ contract SecureSignatureReplayTest is Test {
         uint256 amount = 1 ether;
         uint256 deadline = block.timestamp + 1 days;
 
-        (uint8 v, bytes32 r, bytes32 s) =
-            signClaim(amount, 0, deadline);
+        (uint8 v, bytes32 r, bytes32 s) = signClaim(amount, 0, deadline);
 
         vm.warp(deadline + 1);
 
@@ -98,8 +78,7 @@ contract SecureSignatureReplayTest is Test {
         uint256 amount = 1 ether;
         uint256 deadline = block.timestamp + 1 days;
 
-        (uint8 v, bytes32 r, bytes32 s) =
-            signClaim(amount, 1, deadline);
+        (uint8 v, bytes32 r, bytes32 s) = signClaim(amount, 1, deadline);
 
         vm.prank(bob);
         vm.expectRevert("Invalid signature");

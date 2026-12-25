@@ -31,7 +31,6 @@ contract DoSTest is Test {
         assertEq(alice.balance, 10 ether);
     }
 
-
     function testAttackerBlocksNewKing() public {
         attacker.attack{value: 1 ether}(address(throne));
 

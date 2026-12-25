@@ -18,13 +18,8 @@ contract SignatureReplayTest is Test {
         vm.deal(address(target), 2 ether);
     }
 
-    function signClaim(
-        uint256 amount,
-        uint256 deadline
-    ) internal returns (uint8 v, bytes32 r, bytes32 s) {
-        bytes32 digest = keccak256(
-            abi.encode(address(target), bob, amount, deadline)
-        );
+    function signClaim(uint256 amount, uint256 deadline) internal returns (uint8 v, bytes32 r, bytes32 s) {
+        bytes32 digest = keccak256(abi.encode(address(target), bob, amount, deadline));
 
         return vm.sign(signerPrivateKey, digest);
     }

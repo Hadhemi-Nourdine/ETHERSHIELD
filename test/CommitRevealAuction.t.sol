@@ -1,4 +1,3 @@
-
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -15,28 +14,12 @@ contract CommitRevealAuctionTest is Test {
         auction = new CommitRevealAuction(1 days, 1 days);
     }
 
-    function makeCommitment(
-        address bidder,
-        uint256 amount,
-        string memory secret
-    ) internal view returns (bytes32) {
-        return keccak256(
-            abi.encode(
-                address(auction),
-                block.chainid,
-                bidder,
-                amount,
-                secret
-            )
-        );
+    function makeCommitment(address bidder, uint256 amount, string memory secret) internal view returns (bytes32) {
+        return keccak256(abi.encode(address(auction), block.chainid, bidder, amount, secret));
     }
 
     function testAliceCanCommitAndReveal() public {
-        bytes32 commitment = makeCommitment(
-            alice,
-            1 ether,
-            "alice-secret"
-        );
+        bytes32 commitment = makeCommitment(alice, 1 ether, "alice-secret");
 
         vm.prank(alice);
         auction.commitBid(commitment);
@@ -52,11 +35,7 @@ contract CommitRevealAuctionTest is Test {
     }
 
     function testWrongSecretIsRejected() public {
-        bytes32 commitment = makeCommitment(
-            alice,
-            1 ether,
-            "correct-secret"
-        );
+        bytes32 commitment = makeCommitment(alice, 1 ether, "correct-secret");
 
         vm.prank(alice);
         auction.commitBid(commitment);
@@ -69,11 +48,7 @@ contract CommitRevealAuctionTest is Test {
     }
 
     function testCannotRevealTwice() public {
-        bytes32 commitment = makeCommitment(
-            alice,
-            1 ether,
-            "alice-secret"
-        );
+        bytes32 commitment = makeCommitment(alice, 1 ether, "alice-secret");
 
         vm.prank(alice);
         auction.commitBid(commitment);
@@ -89,17 +64,9 @@ contract CommitRevealAuctionTest is Test {
     }
 
     function testHigherRevealedBidWins() public {
-        bytes32 aliceCommitment = makeCommitment(
-            alice,
-            1 ether,
-            "alice-secret"
-        );
+        bytes32 aliceCommitment = makeCommitment(alice, 1 ether, "alice-secret");
 
-        bytes32 bobCommitment = makeCommitment(
-            bob,
-            2 ether,
-            "bob-secret"
-        );
+        bytes32 bobCommitment = makeCommitment(bob, 2 ether, "bob-secret");
 
         vm.prank(alice);
         auction.commitBid(aliceCommitment);

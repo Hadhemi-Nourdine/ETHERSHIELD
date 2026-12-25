@@ -1,4 +1,3 @@
-
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -17,7 +16,7 @@ contract SecureVault {
         balances[msg.sender] = 0;
 
         // 2. Transfert de l'argent
-        (bool success, ) = msg.sender.call{value: amount}("");
+        (bool success,) = msg.sender.call{value: amount}("");
         require(success, "Echec du transfert");
     }
 }

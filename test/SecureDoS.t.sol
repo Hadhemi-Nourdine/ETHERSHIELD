@@ -48,7 +48,6 @@ contract SecureDoSTest is Test {
         vm.prank(alice);
         vm.expectRevert("Nothing to withdraw");
         throne.withdraw();
-
     }
 
     function testLowBidRejected() public {

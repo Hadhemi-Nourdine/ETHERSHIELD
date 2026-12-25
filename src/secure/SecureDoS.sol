@@ -14,7 +14,6 @@ contract SecureDoS {
             pendingReturns[king] += highestBid;
         }
 
-
         king = msg.sender;
         highestBid = msg.value;
     }

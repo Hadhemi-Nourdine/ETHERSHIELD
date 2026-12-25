@@ -1,4 +1,3 @@
-
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -34,14 +33,9 @@ contract CommitRevealAuction {
         require(commitments[msg.sender] != bytes32(0), "No commitment");
         require(!revealed[msg.sender], "Already revealed");
 
-        bytes32 expectedCommitment = keccak256(
-            abi.encode(address(this), block.chainid, msg.sender, amount, secret)
-        );
+        bytes32 expectedCommitment = keccak256(abi.encode(address(this), block.chainid, msg.sender, amount, secret));
 
-        require(
-            commitments[msg.sender] == expectedCommitment,
-            "Invalid commitment"
-        );
+        require(commitments[msg.sender] == expectedCommitment, "Invalid commitment");
 
         revealed[msg.sender] = true;
 

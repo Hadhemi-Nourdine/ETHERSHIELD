@@ -15,7 +15,6 @@ contract DoSVulnerable {
         king = msg.sender;
         highestBid = msg.value;
 
-
         if (previousKing != address(0)) {
             (bool success,) = previousKing.call{value: previousBid}("");
             require(success, "Refund failed");

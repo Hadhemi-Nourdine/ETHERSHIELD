@@ -1,4 +1,3 @@
-
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -6,7 +5,6 @@ import "forge-std/Test.sol";
 import "../src/vulnerable/VulnerableVault.sol";
 
 contract ReentrancyTest is Test {
-
     VulnerableVault vault;
 
     address alice = address(1);
@@ -21,7 +19,6 @@ contract ReentrancyTest is Test {
     }
 
     function testNormalDepositAndWithdraw() public {
-
         assertEq(vault.balances(alice), 5 ether);
 
         vm.prank(alice);
