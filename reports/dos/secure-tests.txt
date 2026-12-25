@@ -1,0 +1,12 @@
+Compiling 1 files with Solc 0.8.39
+Solc 0.8.39 finished in 412.40ms
+Compiler run successful!
+
+Ran 4 tests for test/SecureDoS.t.sol:SecureDoSTest
+[PASS] testAttackerCannotBlockNewKing() (gas: 162205)
+[PASS] testCannotWithdrawWithoutRefund() (gas: 34642)
+[PASS] testLowBidRejected() (gas: 116873)
+[PASS] testPreviousKingCanWithdraw() (gas: 183774)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 3.60ms (332.47µs CPU time)
+
+Ran 1 test suite in 7.40ms (3.60ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)

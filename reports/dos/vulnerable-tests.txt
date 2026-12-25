@@ -1,0 +1,10 @@
+Compiling 38 files with Solc 0.8.39
+Solc 0.8.39 finished in 659.04ms
+Compiler run successful!
+
+Ran 2 tests for test/DoS.t.sol:DoSTest
+[PASS] testAttackerBlocksNewKing() (gas: 150211)
+[PASS] testPreviousKingIsRefunded() (gas: 142106)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 19.84ms (20.79ms CPU time)
+
+Ran 1 test suite in 54.68ms (19.84ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
