@@ -1,0 +1,10 @@
+Compiler run successful!
+
+Ran 4 tests for test/CommitRevealAuction.t.sol:CommitRevealAuctionTest
+[PASS] testAliceCanCommitAndReveal() (gas: 184908)
+[PASS] testCannotRevealTwice() (gas: 190745)
+[PASS] testHigherRevealedBidWins() (gas: 285862)
+[PASS] testWrongSecretIsRejected() (gas: 97603)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 3.15ms (310.82µs CPU time)
+
+Ran 1 test suite in 9.61ms (3.15ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)
